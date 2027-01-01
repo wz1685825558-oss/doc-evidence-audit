@@ -10,6 +10,7 @@ import unicodedata
 # equivalence between differently scaled or scoped values.
 UNITS = ("个百分点","percentage points","per cent","percent","million","billion","thousand","千瓦时","人民币","万美元","百万","亿元","万元","万人",
          "MHz","GHz","kWh","GB","MB","KB","USD","CNY","JPY","RMB","km","cm","mm","kg","mg",
+         "ft","yd","mi","lb","oz","gal","qt","ha","kPa","bar",
          "ms","mL","mAh","Wh","kW","MPa","Pa","mmHg","ppm","°C","°F","%","‰","元","万","亿",
          "年","月","日","天","小时","分钟","秒","人","件","次","名","条","个","项","例","台","所","米","吨","克","倍","分","W","V","A",
          "m","g","s","h","L")

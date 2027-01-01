@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-evidence-audit"
+version = "0.2.0"
+description = "Local deterministic document quotation and numeric evidence verification with reproducible bilingual fixtures."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=5,<7"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+doc-evidence = "doc_evidence.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["doc_evidence*"]

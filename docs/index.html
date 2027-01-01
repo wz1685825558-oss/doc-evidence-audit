@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="See how Doc Evidence Audit detects wrong PDF pages, invented quotes and numeric mismatches. Local open-source evidence checks, no model API.">
+<meta property="og:title" content="Doc Evidence Audit · AI citations you can inspect">
+<meta property="og:description" content="Try six reproducible cases from the real Python evidence engine.">
+<title>Doc Evidence Audit · Evidence Lab</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="demo-data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="nav"><a class="brand" href="#top"><span class="logo" aria-hidden="true">✓</span> Doc Evidence <span class="muted">Audit</span></a><div class="nav-actions"><button id="lang" class="subtle" type="button" aria-label="Switch language">中文</button><a class="repo-link" href="https://github.com/wz1685825558-oss/doc-evidence-audit">GitHub ↗</a></div></div></header>
+<main id="top">
+<section class="hero"><div class="eyebrow"><span class="pulse"></span><span data-en="OPEN-SOURCE · LOCAL-FIRST" data-zh="开源 · 本地优先">OPEN-SOURCE · LOCAL-FIRST</span></div>
+<h1 data-en="Don't trust the footnote. Check the evidence." data-zh="别只相信 AI 的引文。核对证据。">Don't trust the footnote. <em>Check the evidence.</em></h1>
+<p data-en="A deterministic evidence audit for AI-generated document claims. Verify physical pages, literal quotations and numbers against the original source." data-zh="面向 AI 文档回答的确定性字面证据核查。核对原始 PDF 的物理页码、原文引句、数字和单位。">A deterministic evidence audit for AI-generated document claims. Verify physical pages, literal quotations and numbers against the original source.</p>
+<div class="hero-actions"><a class="primary" href="#lab" data-en="Try six examples ↓" data-zh="体验六种案例 ↓">Try six examples ↓</a><a class="secondary" href="https://github.com/wz1685825558-oss/doc-evidence-audit#quick-start" data-en="Install the open-source tool ↗" data-zh="安装开源工具 ↗">Install the open-source tool ↗</a></div>
+<div class="stats"><div><strong>68</strong><span data-en="synthetic regression cases" data-zh="合成回归评测案例">synthetic regression cases</span></div><div><strong>18</strong><span data-en="automated tests" data-zh="自动化测试">automated tests</span></div><div><strong>0</strong><span data-en="runtime API requests" data-zh="运行时 API 请求">runtime API requests</span></div></div>
+</section>
+<section id="lab" class="lab">
+<div class="section-head"><div><div class="eyebrow" data-en="INTERACTIVE EVIDENCE LAB" data-zh="交互式证据实验室">INTERACTIVE EVIDENCE LAB</div><h2 data-en="Find the error in the answer." data-zh="看看 AI 答案错在哪里。">Find the error in the answer.</h2></div><span class="badge" data-en="Actual engine replay · v0.3" data-zh="真实引擎结果回放 · v0.3">Actual engine replay · v0.3</span></div>
+<p class="hint" data-en="Choose a scenario. The demo reveals an actual saved Python engine result against a fictional two-page PDF. No document upload, API, or browser-side verification of arbitrary files." data-zh="选择案例，查看 Python 引擎对虚构两页 PDF 的真实核查结果。此演示回放已计算结果，不上传文件，也不声称能在浏览器中核查任意 PDF。">Choose a scenario. The demo reveals an actual saved Python engine result against a fictional two-page PDF. No document upload, API, or browser-side verification of arbitrary files.</p>
+<div id="cases" class="case-grid" role="group" aria-label="Evidence cases"></div>
+<div class="workspace">
+<div class="panel"><div class="panel-head"><span class="panel-number">01</span><div><h3 data-en="Source document" data-zh="原始文档">Source document</h3><p data-en="Fictional PDF · extracted text" data-zh="虚构 PDF · 提取文本">Fictional PDF · extracted text</p></div></div><div class="tabs" id="pages" role="group" aria-label="Source pages"></div><div class="paper" id="source-page" aria-live="polite"></div><div class="source-meta"><span id="source-index"></span><span class="muted" data-en="Physical page numbers" data-zh="物理页码，从 1 开始">Physical page numbers</span></div></div>
+<div class="panel"><div class="panel-head"><span class="panel-number">02</span><div><h3 data-en="AI-generated claim" data-zh="AI 生成的主张">AI-generated claim</h3><p data-en="Claim + its submitted evidence" data-zh="主张与提交的证据">Claim + its submitted evidence</p></div></div><div class="claim-label" data-en="STATEMENT" data-zh="主张">STATEMENT</div><p class="statement" id="statement"></p><div class="claim-label" data-en="CITED PAGE AND QUOTE" data-zh="引用页码与引文">CITED PAGE AND QUOTE</div><span class="page-chip" id="cited-page"></span><blockquote id="quote"></blockquote><div class="claim-label" data-en="EXPLICIT NUMERIC CHECKS" data-zh="显式数值检查">EXPLICIT NUMERIC CHECKS</div><div id="literals"></div><button class="primary wide" type="button" id="run" data-en="Reveal audit result" data-zh="查看核查结果">Reveal audit result</button></div>
+</div>
+<div id="result" class="result" aria-live="polite" hidden>
+<div class="result-top"><div><div id="verdict" class="verdict"></div><h3 id="explanation"></h3></div><button id="download" class="subtle" type="button" data-en="Download claim JSON ↓" data-zh="下载主张 JSON ↓">Download claim JSON ↓</button></div><div id="details" class="details"></div><p class="result-note" data-en="Passing literal checks does not prove the claim is true or the quotation entails it. Review meaning, context, and limitations separately." data-zh="字面检查通过并不证明主张为真或引文能够逻辑蕴含主张。仍需核对语义、上下文与限制。">Passing literal checks does not prove the claim is true or the quotation entails it. Review meaning, context, and limitations separately.</p>
+</div>
+</section>
+<section class="how"><div class="section-head"><div><div class="eyebrow" data-en="FOR DEVELOPERS" data-zh="面向开发者">FOR DEVELOPERS</div><h2 data-en="Add evidence checks to your workflow." data-zh="把证据核查加入工作流。">Add evidence checks to your workflow.</h2></div></div>
+<div class="integration"><div><h3 data-en="Run locally" data-zh="本地运行">Run locally</h3><p data-en="Use structured claims and original PDFs. The installed engine provides deterministic JSON/HTML and exit codes for CI." data-zh="输入结构化主张和原始 PDF，得到可在 CI 中使用的 JSON/HTML 报告及退出码。">Use structured claims and original PDFs. The installed engine provides deterministic JSON/HTML and exit codes for CI.</p><a href="https://github.com/wz1685825558-oss/doc-evidence-audit#quick-start" data-en="Read the quick start ↗" data-zh="查看快速开始 ↗">Read the quick start ↗</a></div><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>terminal</span><button class="copy" type="button" id="copy" data-en="Copy" data-zh="复制">Copy</button></div><pre id="command">git clone https://github.com/wz1685825558-oss/doc-evidence-audit.git
+cd doc-evidence-audit
+python -m pip install .
+python -m doc_evidence audit examples/claims.json \
+  --source demo=examples/chinese-demo.pdf \
+  --format html -o report.html</pre></div></div>
+<div class="callout"><div><h3 data-en="Found an edge case?" data-zh="发现误判或边界情况？">Found an edge case?</h3><p data-en="Report a reproducible issue. Use synthetic or authorized text, not private documents. Real feedback helps improve the engine." data-zh="欢迎提交可复现的问题。请使用合成或获授权的文本，不要公开私人文档。真实反馈会帮助改进引擎。">Report a reproducible issue. Use synthetic or authorized text, not private documents. Real feedback helps improve the engine.</p></div><a class="secondary" href="https://github.com/wz1685825558-oss/doc-evidence-audit/issues" data-en="Open issues ↗" data-zh="查看 Issues ↗">Open issues ↗</a></div>
+</section>
+</main><footer><span>Doc Evidence Audit · MIT</span><span data-en="Early prototype. Development benchmarks are synthetic, not real-world accuracy." data-zh="早期原型。合成开发评测不等同真实世界准确率。">Early prototype. Development benchmarks are synthetic, not real-world accuracy.</span></footer>
+</body></html>

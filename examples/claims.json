@@ -1,0 +1,25 @@
+{
+  "schema": "doc-evidence-claims/1",
+  "claims": [
+    {
+      "id": "correct-rate",
+      "statement": "合格率为85.5%。",
+      "citations": [{"document": "demo", "page": 1, "quote": "虚构研究：合格率为85.5%，预算为12.5万元。", "numbers": ["85.5%"]}]
+    },
+    {
+      "id": "wrong-page",
+      "statement": "合格率为85.5%。",
+      "citations": [{"document": "demo", "page": 2, "quote": "虚构研究：合格率为85.5%，预算为12.5万元。", "numbers": ["85.5%"]}]
+    },
+    {
+      "id": "wrong-unit",
+      "statement": "预算为12.5元。",
+      "citations": [{"document": "demo", "page": 1, "quote": "虚构研究：合格率为85.5%，预算为12.5万元。", "numbers": ["12.5元"]}]
+    },
+    {
+      "id": "omitted-number-check",
+      "statement": "合格率为95.5%。",
+      "citations": [{"document": "demo", "page": 1, "quote": "虚构研究：合格率为85.5%，预算为12.5万元。"}]
+    }
+  ]
+}

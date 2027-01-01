@@ -1,0 +1,173 @@
+{
+  "schema": "doc-evidence-report/1",
+  "scope": "Physical page, normalized literal quotation, claimed numeric literals; not semantic entailment or truth.",
+  "settings": {
+    "min_quote_chars": 8
+  },
+  "documents": [
+    {
+      "id": "demo",
+      "name": "chinese-demo.pdf",
+      "sha256": "5bf37c840e86fb0926b530c639b3119a3afa436779837b973380fe189bc223a2",
+      "page_count": 2,
+      "unreadable_pages": []
+    }
+  ],
+  "summary": {
+    "claims": 4,
+    "unverified_declared": 0,
+    "evidence_checks_pass": 1,
+    "review_required": 3,
+    "citation_status_counts": {
+      "quote_matched": 3,
+      "wrong_page": 1
+    }
+  },
+  "claims": [
+    {
+      "id": "correct-rate",
+      "statement": "合格率为85.5%。",
+      "status": "evidence_checks_pass",
+      "citations": [
+        {
+          "document": "demo",
+          "page": 1,
+          "quote": "虚构研究：合格率为85.5%，预算为12.5万元。",
+          "status": "quote_matched",
+          "normalized_start": 0,
+          "normalized_end": 25,
+          "other_matching_pages": [],
+          "occurrences": 1,
+          "numeric_checks": [
+            {
+              "literal": "85.5%",
+              "status": "present"
+            }
+          ],
+          "evidence_numeric_values": [
+            {
+              "value": "85.5",
+              "unit": "%"
+            },
+            {
+              "value": "12.5",
+              "unit": "万元"
+            }
+          ]
+        }
+      ],
+      "statement_numeric_checks": [
+        {
+          "literal": "85.5%",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "demo",
+              "page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrong-page",
+      "statement": "合格率为85.5%。",
+      "status": "review_required",
+      "citations": [
+        {
+          "document": "demo",
+          "page": 2,
+          "quote": "虚构研究：合格率为85.5%，预算为12.5万元。",
+          "status": "wrong_page",
+          "other_matching_pages": [
+            1
+          ],
+          "numeric_checks": []
+        }
+      ],
+      "statement_numeric_checks": [
+        {
+          "literal": "85.5%",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "wrong-unit",
+      "statement": "预算为12.5元。",
+      "status": "review_required",
+      "citations": [
+        {
+          "document": "demo",
+          "page": 1,
+          "quote": "虚构研究：合格率为85.5%，预算为12.5万元。",
+          "status": "quote_matched",
+          "normalized_start": 0,
+          "normalized_end": 25,
+          "other_matching_pages": [],
+          "occurrences": 1,
+          "numeric_checks": [
+            {
+              "literal": "12.5元",
+              "status": "not_in_quote"
+            }
+          ],
+          "evidence_numeric_values": [
+            {
+              "value": "85.5",
+              "unit": "%"
+            },
+            {
+              "value": "12.5",
+              "unit": "万元"
+            }
+          ]
+        }
+      ],
+      "statement_numeric_checks": [
+        {
+          "literal": "12.5元",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "omitted-number-check",
+      "statement": "合格率为95.5%。",
+      "status": "review_required",
+      "citations": [
+        {
+          "document": "demo",
+          "page": 1,
+          "quote": "虚构研究：合格率为85.5%，预算为12.5万元。",
+          "status": "quote_matched",
+          "normalized_start": 0,
+          "normalized_end": 25,
+          "other_matching_pages": [],
+          "occurrences": 1,
+          "numeric_checks": [],
+          "evidence_numeric_values": [
+            {
+              "value": "85.5",
+              "unit": "%"
+            },
+            {
+              "value": "12.5",
+              "unit": "万元"
+            }
+          ]
+        }
+      ],
+      "statement_numeric_checks": [
+        {
+          "literal": "95.5%",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ]
+    }
+  ],
+  "unverified_declared": []
+}

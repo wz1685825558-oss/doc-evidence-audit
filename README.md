@@ -7,7 +7,7 @@ literal quotes, and numeric evidence in AI-generated summaries and research note
 An explicit JSON contract makes it easy to integrate into RAG pipelines, document
 review, CI, and agent tools without a paid model or network service.
 
-[中文说明](README.zh-CN.md) · [Schema](claims.schema.json) · [Benchmark](benchmarks/README.md)
+[中文说明](README.zh-CN.md) · [Browser demo](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [Real-PDF evaluation](real_evaluation/README.md) · [Schema](claims.schema.json) · [Benchmark](benchmarks/README.md)
 
 > This is a lexical evidence auditor, **not an AI fact checker**. A quote can be
 > real and still be irrelevant, contradictory, or misinterpreted. The tool never
@@ -137,6 +137,8 @@ python -m unittest discover -s tests -v
 python benchmarks/run.py
 ```
 
+The separate real public-PDF post-development evaluation includes 24 manual contrastive checks across NIST, NASA, and CFPB files. See the [methodology and before/after results](real_evaluation/README.md), including one failure found and fixed. It is not independent validation.
+
 The synthetic development benchmark contains deliberately contrasting correct and
 incorrect references, including Chinese units, unsupported dates, similar
 percentages, signs, duplicate quotes and values absent from the actual evidence.
@@ -168,5 +170,7 @@ Related work includes [ALCE](https://github.com/princeton-nlp/ALCE) for citation
 evaluation and [Ethos](https://github.com/docushell/ethos) for deterministic
 document evidence. This project focuses on simple source-agnostic evidence
 contracts, bilingual numeric regression cases, and readable audit artifacts.
+
+Try the [provider-neutral RAG integration example](examples/rag_integration.py) to route failed lexical evidence checks to human review.
 
 MIT license. Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).

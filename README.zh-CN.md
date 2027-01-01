@@ -2,6 +2,8 @@
 
 **不是只检查页码，而是核对 AI 引用是否真的在原文中出现。**
 
+[在线演示](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [真实公开 PDF 评测](real_evaluation/README.md) · [RAG 集成示例](examples/rag_integration.py)
+
 适合 AI 学习、研究笔记、RAG 开发、智能体文档审阅工作流。工具完全本地运行，
 无需 API Key，不上传 PDF，也不需要下载大模型。本项目只核查**字面证据**，
 不会宣称任何主张是真实或已被语义证实。

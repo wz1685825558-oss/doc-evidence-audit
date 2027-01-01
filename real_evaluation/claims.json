@@ -1,0 +1,269 @@
+{
+  "schema": "doc-evidence-claims/1",
+  "claims": [
+    {
+      "id": "nist-01",
+      "statement": "The listed factor is 2.54.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 1,
+          "quote": "in inch 2.54 centimeter cm"
+        }
+      ]
+    },
+    {
+      "id": "nist-02",
+      "statement": "The listed factor is 2.54.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 2,
+          "quote": "in inch 2.54 centimeter cm"
+        }
+      ]
+    },
+    {
+      "id": "nist-03",
+      "statement": "The listed factor is 2.45.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 1,
+          "quote": "in inch 2.54 centimeter cm"
+        }
+      ]
+    },
+    {
+      "id": "nist-04",
+      "statement": "The factor is 2.45.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 1,
+          "quote": "in inch 2.45 centimeter cm"
+        }
+      ]
+    },
+    {
+      "id": "nist-05",
+      "statement": "The listed factor is 3.28.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 2,
+          "quote": "m meter 3.28 foot ft"
+        }
+      ]
+    },
+    {
+      "id": "nist-06",
+      "statement": "The listed factor is 3.28 ft.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 2,
+          "quote": "m meter 3.28 foot ft"
+        }
+      ]
+    },
+    {
+      "id": "nist-07",
+      "statement": "The listed factor is 0.03.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 2,
+          "quote": "mL milliliter 0.03 fluid ounce fl oz"
+        }
+      ]
+    },
+    {
+      "id": "nist-08",
+      "statement": "The factor is 0.0.",
+      "citations": [
+        {
+          "document": "nist",
+          "page": 2,
+          "quote": "mL milliliter 0.0"
+        }
+      ]
+    },
+    {
+      "id": "mars-01",
+      "statement": "The document states about 10%.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 15,
+          "quote": "Mass: About 10% that of Earth"
+        }
+      ]
+    },
+    {
+      "id": "mars-02",
+      "statement": "The document states about 10%.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 14,
+          "quote": "Mass: About 10% that of Earth"
+        }
+      ]
+    },
+    {
+      "id": "mars-03",
+      "statement": "The document states about 100%.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 15,
+          "quote": "Mass: About 10% that of Earth"
+        }
+      ]
+    },
+    {
+      "id": "mars-04",
+      "statement": "The document states about 10.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 15,
+          "quote": "Mass: About 10% that of Earth"
+        }
+      ]
+    },
+    {
+      "id": "mars-05",
+      "statement": "The quoted value is 38%.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 15,
+          "quote": "Gravity: About 38% as strong as Earth’s"
+        }
+      ]
+    },
+    {
+      "id": "mars-06",
+      "statement": "The quoted value is 39%.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 15,
+          "quote": "Gravity: About 39% as strong as Earth’s"
+        }
+      ]
+    },
+    {
+      "id": "mars-07",
+      "statement": "The quoted count is 19.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 14,
+          "quote": "19 cameras on the rover"
+        }
+      ]
+    },
+    {
+      "id": "mars-08",
+      "statement": "The quoted count is 9.",
+      "citations": [
+        {
+          "document": "mars",
+          "page": 14,
+          "quote": "19 cameras on the rover"
+        }
+      ]
+    },
+    {
+      "id": "zh-01",
+      "statement": "文件描述的時間是15天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 52,
+          "quote": "公司有 15 天時間作出回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-02",
+      "statement": "文件描述的時間是15天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 50,
+          "quote": "公司有 15 天時間作出回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-03",
+      "statement": "文件描述的時間是5天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 52,
+          "quote": "公司有 15 天時間作出回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-04",
+      "statement": "文件描述的時間是60天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 52,
+          "quote": "需要長達 60 天才能向您和 CFPB 作出最終回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-05",
+      "statement": "文件描述的時間是60。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 52,
+          "quote": "需要長達 60 天才能向您和 CFPB 作出最終回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-06",
+      "statement": "文件列出的號碼是211。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 40,
+          "quote": "請撥打 211 號碼或當地緊急援助中心"
+        }
+      ]
+    },
+    {
+      "id": "zh-07",
+      "statement": "文件描述的時間是15天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 100,
+          "quote": "公司有 15 天時間作出回應"
+        }
+      ]
+    },
+    {
+      "id": "zh-08",
+      "statement": "文件描述的時間是50天。",
+      "citations": [
+        {
+          "document": "cfpb-zh",
+          "page": 52,
+          "quote": "公司有 50 天時間作出回應"
+        }
+      ]
+    }
+  ]
+}

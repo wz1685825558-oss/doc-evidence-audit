@@ -1,0 +1,98 @@
+{
+  "nist-01": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "nist-02": {
+    "expected_pass": false,
+    "reason": "wrong side of the card"
+  },
+  "nist-03": {
+    "expected_pass": false,
+    "reason": "changed numeric literal"
+  },
+  "nist-04": {
+    "expected_pass": false,
+    "reason": "fabricated quote"
+  },
+  "nist-05": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "nist-06": {
+    "expected_pass": false,
+    "reason": "table unit is not adjacent in the supported lexical format; needs review, not a truth verdict"
+  },
+  "nist-07": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "nist-08": {
+    "expected_pass": false,
+    "reason": "literal cut into another numeric token"
+  },
+  "mars-01": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "mars-02": {
+    "expected_pass": false,
+    "reason": "wrong physical page"
+  },
+  "mars-03": {
+    "expected_pass": false,
+    "reason": "wrong numeric literal"
+  },
+  "mars-04": {
+    "expected_pass": false,
+    "reason": "percentage unit missing"
+  },
+  "mars-05": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "mars-06": {
+    "expected_pass": false,
+    "reason": "fabricated quote"
+  },
+  "mars-07": {
+    "expected_pass": true,
+    "reason": "literal and value match"
+  },
+  "mars-08": {
+    "expected_pass": false,
+    "reason": "changed count, not another value in the page"
+  },
+  "zh-01": {
+    "expected_pass": true,
+    "reason": "literal and unit match"
+  },
+  "zh-02": {
+    "expected_pass": false,
+    "reason": "printed page number instead of physical PDF page"
+  },
+  "zh-03": {
+    "expected_pass": false,
+    "reason": "changed number"
+  },
+  "zh-04": {
+    "expected_pass": true,
+    "reason": "literal and unit match"
+  },
+  "zh-05": {
+    "expected_pass": false,
+    "reason": "omitted day unit"
+  },
+  "zh-06": {
+    "expected_pass": true,
+    "reason": "line-wrapped Chinese quote, literal numeric token"
+  },
+  "zh-07": {
+    "expected_pass": false,
+    "reason": "page has no extractable text"
+  },
+  "zh-08": {
+    "expected_pass": false,
+    "reason": "fabricated quote"
+  }
+}

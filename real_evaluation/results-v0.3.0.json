@@ -1,0 +1,389 @@
+{
+  "cases": 24,
+  "matching_triage": 24,
+  "mismatches": [],
+  "items": [
+    {
+      "id": "nist-01",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "2.54",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "nist",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "nist-02",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "wrong_page",
+      "actual_statement_numbers": [
+        {
+          "literal": "2.54",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "wrong side of the card"
+    },
+    {
+      "id": "nist-03",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "2.45",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "changed numeric literal"
+    },
+    {
+      "id": "nist-04",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_not_found",
+      "actual_statement_numbers": [
+        {
+          "literal": "2.45",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "fabricated quote"
+    },
+    {
+      "id": "nist-05",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "3.28",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "nist",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "nist-06",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "3.28 ft",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "table unit is not adjacent in the supported lexical format; needs review, not a truth verdict"
+    },
+    {
+      "id": "nist-07",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "0.03",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "nist",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "nist-08",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_truncates_token",
+      "actual_statement_numbers": [
+        {
+          "literal": "0.0",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "literal cut into another numeric token"
+    },
+    {
+      "id": "mars-01",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "10%",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "mars",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "mars-02",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "wrong_page",
+      "actual_statement_numbers": [
+        {
+          "literal": "10%",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "wrong physical page"
+    },
+    {
+      "id": "mars-03",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "100%",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "wrong numeric literal"
+    },
+    {
+      "id": "mars-04",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "10",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "percentage unit missing"
+    },
+    {
+      "id": "mars-05",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "38%",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "mars",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "mars-06",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_not_found",
+      "actual_statement_numbers": [
+        {
+          "literal": "39%",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "fabricated quote"
+    },
+    {
+      "id": "mars-07",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "19",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "mars",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "reason": "literal and value match"
+    },
+    {
+      "id": "mars-08",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "9",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "changed count, not another value in the page"
+    },
+    {
+      "id": "zh-01",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "15天",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "cfpb-zh",
+              "page": 52
+            }
+          ]
+        }
+      ],
+      "reason": "literal and unit match"
+    },
+    {
+      "id": "zh-02",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "wrong_page",
+      "actual_statement_numbers": [
+        {
+          "literal": "15天",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "printed page number instead of physical PDF page"
+    },
+    {
+      "id": "zh-03",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "5天",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "changed number"
+    },
+    {
+      "id": "zh-04",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "60天",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "cfpb-zh",
+              "page": 52
+            }
+          ]
+        }
+      ],
+      "reason": "literal and unit match"
+    },
+    {
+      "id": "zh-05",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "60",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "omitted day unit"
+    },
+    {
+      "id": "zh-06",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "quote_matched",
+      "actual_statement_numbers": [
+        {
+          "literal": "211",
+          "status": "present_in_matched_quote",
+          "locations": [
+            {
+              "document": "cfpb-zh",
+              "page": 40
+            }
+          ]
+        }
+      ],
+      "reason": "line-wrapped Chinese quote, literal numeric token"
+    },
+    {
+      "id": "zh-07",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "unreadable_page",
+      "actual_statement_numbers": [
+        {
+          "literal": "15天",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "page has no extractable text"
+    },
+    {
+      "id": "zh-08",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "quote_not_found",
+      "actual_statement_numbers": [
+        {
+          "literal": "50天",
+          "status": "not_in_matched_quotes",
+          "locations": []
+        }
+      ],
+      "reason": "fabricated quote"
+    }
+  ],
+  "scope": "Maintainer-authored manual post-development public-PDF lexical checks; not independent fact accuracy or a user-adoption metric."
+}

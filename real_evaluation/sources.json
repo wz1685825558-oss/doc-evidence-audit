@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "nist",
+      "file": "nist.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.365-2024.pdf",
+      "title": "NIST Special Publication 365, Metric Conversion Card (2024)",
+      "source_policy_or_context": "https://www.nist.gov/nist-research-library/library-faqs",
+      "sha256": "714dfe298c99241a5872fcb15af958815af7c6b34be705c24b3dc1e2813c057f"
+    },
+    {
+      "id": "mars",
+      "file": "mars.pdf",
+      "url": "https://science.nasa.gov/wp-content/uploads/2024/03/45585_mars_2020_landing_press_kit.pdf",
+      "title": "NASA/JPL Mars 2020 landing press kit (2021)",
+      "source_policy_or_context": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "ebf82bfe195b328c01a173ac27ca2c0f8e1589ad0af534fc674be14dfd4e52e2"
+    },
+    {
+      "id": "cfpb-zh",
+      "file": "cfpb-zh.pdf",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_ymyg_a-financial-empowerment-toolkit_zh.pdf",
+      "title": "Consumer Financial Protection Bureau, Your Money, Your Goals toolkit (Chinese translation; historical)",
+      "source_policy_or_context": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/",
+      "sha256": "b01ff98d385c9b42430802df8fb34c8da378176467635d3922cb5ba9609337ac"
+    }
+  ],
+  "retrieved": "2027-01-01",
+  "distribution": "Original PDFs are not bundled. Retrieve from publisher."
+}

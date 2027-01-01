@@ -57,6 +57,14 @@ class EngineTests(unittest.TestCase):
         docs={"demo":doc(["The amount is 5 million. The change is 3 percentage points."])}
         self.assertEqual(audit(payload("The amount is 5.",[citation("The amount is 5 million.")]),docs)["summary"]["review_required"],1)
 
+    def test_abbreviated_unit_not_erased(self):
+        # Post-development public NIST conversion-card case: the old lexer
+        # silently stripped "ft" in a statement to a unitless number.
+        self.assertEqual(parse_literal("3.28 ft"),(Decimal("3.28"),"ft"))
+        docs={"demo":doc(["m meter 3.28 foot ft"])}
+        r=audit(payload("The listed factor is 3.28 ft.",[citation("m meter 3.28 foot ft")]),docs)
+        self.assertEqual(r["summary"]["review_required"],1)
+
     def test_statement_numbers_auto(self):
         docs={"demo":doc(["Sample response rate was 25%."])}
         for statement,pass_ in [("Rate is 25%.",True),("Rate is 25.0%.",True),("Rate is 25.",False),("Rate is 35%.",False)]:

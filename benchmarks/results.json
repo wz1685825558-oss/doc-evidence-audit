@@ -1,0 +1,7 @@
+{
+  "cases": 68,
+  "exact_label_pass": 68,
+  "label_mismatches": [],
+  "page_only_baseline_accuracy": 0.39705882352941174,
+  "note": "Synthetic development benchmark; not independent validation or semantic fact checking."
+}

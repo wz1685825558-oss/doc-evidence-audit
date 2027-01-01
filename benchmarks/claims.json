@@ -1,0 +1,905 @@
+{
+  "schema": "doc-evidence-claims/1",
+  "claims": [
+    {
+      "id": "en_exact",
+      "statement": "Evidence assertion en_exact",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The study enrolled 120 participants.",
+          "numbers": [
+            "120"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_wrong_page",
+      "statement": "Evidence assertion en_wrong_page",
+      "citations": [
+        {
+          "document": "en",
+          "page": 2,
+          "quote": "The study enrolled 120 participants.",
+          "numbers": [
+            "120"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_fabricated",
+      "statement": "Evidence assertion en_fabricated",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The study enrolled 200 participants.",
+          "numbers": [
+            "200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_percent_correct",
+      "statement": "Evidence assertion en_percent_correct",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The response rate was 25%.",
+          "numbers": [
+            "25%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_percent_incorrect",
+      "statement": "Evidence assertion en_percent_incorrect",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The response rate was 25%.",
+          "numbers": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_percent_decimal_equivalence",
+      "statement": "Evidence assertion en_percent_decimal_equivalence",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The response rate was 25%.",
+          "numbers": [
+            "25.0%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_same_page_wrong_number",
+      "statement": "Evidence assertion en_same_page_wrong_number",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The study enrolled 120 participants.",
+          "numbers": [
+            "25%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_phantom_unit",
+      "statement": "Evidence assertion en_phantom_unit",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The sample dose was 12.5 mg.",
+          "numbers": [
+            "12.5 kg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_dose",
+      "statement": "Evidence assertion en_dose",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The sample dose was 12.5 mg.",
+          "numbers": [
+            "12.50 mg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_budget",
+      "statement": "Evidence assertion en_budget",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The annual budget was USD 1,200.",
+          "numbers": [
+            "USD 1200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_currency_missing",
+      "statement": "Evidence assertion en_currency_missing",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The annual budget was USD 1,200.",
+          "numbers": [
+            "1200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_currency_change",
+      "statement": "Evidence assertion en_currency_change",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The annual budget was USD 1,200.",
+          "numbers": [
+            "JPY 1200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_empty_page",
+      "statement": "Evidence assertion en_empty_page",
+      "citations": [
+        {
+          "document": "en",
+          "page": 3,
+          "quote": "All measurements are preliminary.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_out_of_range",
+      "statement": "Evidence assertion en_out_of_range",
+      "citations": [
+        {
+          "document": "en",
+          "page": 9,
+          "quote": "All measurements are preliminary.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_unknown_document",
+      "statement": "Evidence assertion en_unknown_document",
+      "citations": [
+        {
+          "document": "not_loaded",
+          "page": 1,
+          "quote": "All measurements are preliminary.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_too_short",
+      "statement": "Evidence assertion en_too_short",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "Orion",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_duplicate",
+      "statement": "Evidence assertion en_duplicate",
+      "citations": [
+        {
+          "document": "en",
+          "page": 2,
+          "quote": "All measurements are preliminary.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_substring_number",
+      "statement": "Evidence assertion en_substring_number",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The reported growth was 12",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_substring_unit",
+      "statement": "Evidence assertion en_substring_unit",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The unit is 10",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_negative",
+      "statement": "Evidence assertion en_negative",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The measured temperature was −3.5°C.",
+          "numbers": [
+            "-3.5°C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_sign_lost",
+      "statement": "Evidence assertion en_sign_lost",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The measured temperature was −3.5°C.",
+          "numbers": [
+            "3.5°C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_size",
+      "statement": "Evidence assertion en_size",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The data size was 20 GB.",
+          "numbers": [
+            "20GB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_unsupported_unit",
+      "statement": "Evidence assertion en_unsupported_unit",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The unsupported throughput was 20 GBps.",
+          "numbers": [
+            "20 GB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_identifier",
+      "statement": "Evidence assertion en_identifier",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The record ID was AB120.",
+          "numbers": [
+            "120"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_date_fragment",
+      "statement": "Evidence assertion en_date_fragment",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The date is 2027-01-01.",
+          "numbers": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_invalid_group",
+      "statement": "Evidence assertion en_invalid_group",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The malformed value is 12,34.",
+          "numbers": [
+            "34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_punctuation",
+      "statement": "Evidence assertion en_punctuation",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The final count was 123.",
+          "numbers": [
+            "123"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_word_fragment",
+      "statement": "Evidence assertion en_word_fragment",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "betasignal",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_invalid_literal",
+      "statement": "Evidence assertion en_invalid_literal",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The sample dose was 12.5 mg.",
+          "numbers": [
+            "around 12.5 mg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_decimal_prefix",
+      "statement": "Evidence assertion en_decimal_prefix",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The ratio is 1",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "en_percent_word",
+      "statement": "Evidence assertion en_percent_word",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The estimate is 20 percent.",
+          "numbers": [
+            "20%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_percent_not_bare",
+      "statement": "Evidence assertion en_percent_not_bare",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The estimate is 20 percent.",
+          "numbers": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_magnitude",
+      "statement": "Evidence assertion en_magnitude",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The fund totals 5 million.",
+          "numbers": [
+            "5 million"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_magnitude_not_bare",
+      "statement": "Evidence assertion en_magnitude_not_bare",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The fund totals 5 million.",
+          "numbers": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_points_vs_rate",
+      "statement": "Evidence assertion en_points_vs_rate",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The change is 3 percentage points.",
+          "numbers": [
+            "3%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_points_alias",
+      "statement": "Evidence assertion en_points_alias",
+      "citations": [
+        {
+          "document": "en",
+          "page": 5,
+          "quote": "The change is 3 percentage points.",
+          "numbers": [
+            "3个百分点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_width",
+      "statement": "Evidence assertion zh_width",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "合格率为85.5%。",
+          "numbers": [
+            "85.5%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_thousands",
+      "statement": "Evidence assertion zh_thousands",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "项目共有1,200名志愿者",
+          "numbers": [
+            "1200名"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_budget",
+      "statement": "Evidence assertion zh_budget",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": [
+            "12.5万元"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_scale_changed",
+      "statement": "Evidence assertion zh_scale_changed",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": [
+            "12.5元"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_currency_wrong",
+      "statement": "Evidence assertion zh_currency_wrong",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": [
+            "12.5亿元"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_wrong_page",
+      "statement": "Evidence assertion zh_wrong_page",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 2,
+          "quote": "合格率为85.5%。",
+          "numbers": [
+            "85.5%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_fake_quote",
+      "statement": "Evidence assertion zh_fake_quote",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 2,
+          "quote": "项目共有1000名志愿者。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "zh_repeat",
+      "statement": "Evidence assertion zh_repeat",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "所有数据未经最终审计。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "zh_cjk_whitespace",
+      "statement": "Evidence assertion zh_cjk_whitespace",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "楚河汉界是示例文本。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "zh_negative",
+      "statement": "Evidence assertion zh_negative",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "材料的目标温度为−3.5°C",
+          "numbers": [
+            "-3.5°C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_positive_wrong_quote",
+      "statement": "Evidence assertion zh_positive_wrong_quote",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "材料的目标温度为−3.5°C",
+          "numbers": [
+            "3.5°C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_crowd",
+      "statement": "Evidence assertion zh_crowd",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "报告记录了2万人参与。",
+          "numbers": [
+            "2万人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_convert_not_assumed",
+      "statement": "Evidence assertion zh_convert_not_assumed",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "报告记录了2万人参与。",
+          "numbers": [
+            "20000人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_amount_spacing",
+      "statement": "Evidence assertion zh_amount_spacing",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "金额为 300 元。",
+          "numbers": [
+            "300元"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_blank",
+      "statement": "Evidence assertion zh_blank",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 4,
+          "quote": "所有数据未经最终审计。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "zh_count_punctuation",
+      "statement": "Evidence assertion zh_count_punctuation",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 5,
+          "quote": "样本总数为 123。",
+          "numbers": [
+            "123"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_bad_group",
+      "statement": "Evidence assertion zh_bad_group",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 5,
+          "quote": "误填的数字为12,34。",
+          "numbers": [
+            "34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_partial_percent",
+      "statement": "Evidence assertion zh_partial_percent",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 5,
+          "quote": "误填的数字为12,34。变化为120",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "zh_date_fragment",
+      "statement": "Evidence assertion zh_date_fragment",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 5,
+          "quote": "日期为2027-01-01。",
+          "numbers": [
+            "2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh_unsupported",
+      "statement": "Evidence assertion zh_unsupported",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 5,
+          "quote": "处理速率为20 GBps。",
+          "numbers": [
+            "20GB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statement_en_true",
+      "statement": "The reported rate is 25%.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The response rate was 25%.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_omitted_value",
+      "statement": "The reported rate is 35%.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The response rate was 25%.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_wrong_unit",
+      "statement": "The dose is 12.5 kg.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The sample dose was 12.5 mg.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_wrong_sign",
+      "statement": "The temperature is 3.5°C.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The measured temperature was −3.5°C.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_unknown_date",
+      "statement": "The date is 2027-01-01.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The date is 2027-01-01.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_identifier",
+      "statement": "The identifier is AB120.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 4,
+          "quote": "The record ID was AB120.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_en_currency",
+      "statement": "Budget: USD 1200.",
+      "citations": [
+        {
+          "document": "en",
+          "page": 1,
+          "quote": "The annual budget was USD 1,200.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_zh_true",
+      "statement": "预算是12.5万元。",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_zh_unlisted_wrong",
+      "statement": "预算是12.5元。",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_zh_wrong_scale",
+      "statement": "共有20000人参与。",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 3,
+          "quote": "报告记录了2万人参与。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_zh_correct_width",
+      "statement": "合格率８５．５％。",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "合格率为85.5%。",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "id": "statement_zh_same_page_other_number",
+      "statement": "合格率为85.5%。",
+      "citations": [
+        {
+          "document": "zh",
+          "page": 1,
+          "quote": "预算为12.5万元。",
+          "numbers": []
+        }
+      ]
+    }
+  ]
+}

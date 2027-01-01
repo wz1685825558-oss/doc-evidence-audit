@@ -1,0 +1,10 @@
+{
+  "schema": "doc-evidence-pages/1",
+  "pages": [
+    "Orion trial report (fictional). The study enrolled 120 participants. The response rate was 25%. The sample dose was 12.5 mg. The annual budget was USD 1,200. All measurements are preliminary.",
+    "Pilot extension (fictional). The study enrolled 85 participants. The response rate was 12%. The sample dose was 5 mg. All measurements are preliminary.",
+    "",
+    "Boundary cases (fictional). The reported growth was 120%. The measured temperature was −3.5°C. The data size was 20 GB. The unsupported throughput was 20 GBps. The record ID was AB120. The date is 2027-01-01. The malformed value is 12,34. The final count was 123.",
+    "The code name is alphabetasignal. The phrase shared reference is present. The unit is 10%. The ratio is 1.25. The estimate is 20 percent. The fund totals 5 million. The change is 3 percentage points."
+  ]
+}

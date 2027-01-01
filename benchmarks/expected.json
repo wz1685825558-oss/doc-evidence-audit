@@ -1,0 +1,342 @@
+{
+  "en_exact": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": "fully quoted numeric literal"
+  },
+  "en_wrong_page": {
+    "citation_status": "wrong_page",
+    "pass": false,
+    "reason": ""
+  },
+  "en_fabricated": {
+    "citation_status": "quote_not_found",
+    "pass": false,
+    "reason": ""
+  },
+  "en_percent_correct": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_percent_incorrect": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "missing percentage unit"
+  },
+  "en_percent_decimal_equivalence": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_same_page_wrong_number": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "number elsewhere on the same page is insufficient"
+  },
+  "en_phantom_unit": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_dose": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_budget": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_currency_missing": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_currency_change": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_empty_page": {
+    "citation_status": "unreadable_page",
+    "pass": false,
+    "reason": ""
+  },
+  "en_out_of_range": {
+    "citation_status": "page_out_of_range",
+    "pass": false,
+    "reason": ""
+  },
+  "en_unknown_document": {
+    "citation_status": "unknown_document",
+    "pass": false,
+    "reason": ""
+  },
+  "en_too_short": {
+    "citation_status": "quote_too_short",
+    "pass": false,
+    "reason": ""
+  },
+  "en_duplicate": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": "same quote also on first page"
+  },
+  "en_substring_number": {
+    "citation_status": "quote_truncates_token",
+    "pass": false,
+    "reason": ""
+  },
+  "en_substring_unit": {
+    "citation_status": "quote_truncates_token",
+    "pass": false,
+    "reason": ""
+  },
+  "en_negative": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_sign_lost": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_size": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_unsupported_unit": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_identifier": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_date_fragment": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_invalid_group": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_punctuation": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_word_fragment": {
+    "citation_status": "quote_truncates_token",
+    "pass": false,
+    "reason": ""
+  },
+  "en_invalid_literal": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_decimal_prefix": {
+    "citation_status": "quote_truncates_token",
+    "pass": false,
+    "reason": ""
+  },
+  "en_percent_word": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_percent_not_bare": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_magnitude": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "en_magnitude_not_bare": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_points_vs_rate": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "en_points_alias": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_width": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_thousands": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_budget": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_scale_changed": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_currency_wrong": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_wrong_page": {
+    "citation_status": "wrong_page",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_fake_quote": {
+    "citation_status": "quote_not_found",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_repeat": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_cjk_whitespace": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_negative": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_positive_wrong_quote": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_crowd": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_convert_not_assumed": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_amount_spacing": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_blank": {
+    "citation_status": "unreadable_page",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_count_punctuation": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "zh_bad_group": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_partial_percent": {
+    "citation_status": "quote_truncates_token",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_date_fragment": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "zh_unsupported": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "statement_en_true": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "statement_en_omitted_value": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "statement_en_wrong_unit": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "statement_en_wrong_sign": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "statement_en_unknown_date": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "date format intentionally unsupported"
+  },
+  "statement_en_identifier": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "identifier fragments aren't silently verified"
+  },
+  "statement_en_currency": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "statement_zh_true": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "statement_zh_unlisted_wrong": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": ""
+  },
+  "statement_zh_wrong_scale": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "different units need human conversion"
+  },
+  "statement_zh_correct_width": {
+    "citation_status": "quote_matched",
+    "pass": true,
+    "reason": ""
+  },
+  "statement_zh_same_page_other_number": {
+    "citation_status": "quote_matched",
+    "pass": false,
+    "reason": "elsewhere on the page is not the quoted evidence"
+  }
+}

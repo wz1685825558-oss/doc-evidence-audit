@@ -1,0 +1,7 @@
+{
+  "pages": 600,
+  "claims": 200,
+  "passed": 200,
+  "seconds": 1.58,
+  "note": "Generated smoke test; timings are environment dependent."
+}

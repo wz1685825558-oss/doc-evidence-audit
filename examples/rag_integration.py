@@ -7,11 +7,12 @@ calls, and outputs explicit lexical review signals for integration.
 from pathlib import Path
 import json
 from doc_evidence.engine import audit
+from doc_evidence.claims_io import parse_claims_text
 from doc_evidence.loaders import load_document
 
 def review_model_output(model_json: str, sources: dict, *, require_manual: bool=False) -> dict:
     """Return an evidence report; invalid model JSON/schema raises ValueError."""
-    parsed=json.loads(model_json)
+    parsed=parse_claims_text(model_json)
     report=audit(parsed,sources)
     # Never convert a lexical pass into authorization for an irreversible action.
     review=bool(report["summary"]["review_required"] or report["summary"]["unverified_declared"] or require_manual)

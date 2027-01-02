@@ -2,7 +2,7 @@
 
 **不是只检查页码，而是核对 AI 引用是否真的在原文中出现。**
 
-[在线演示](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [真实公开 PDF 评测](real_evaluation/README.md) · [RAG 集成示例](examples/rag_integration.py)
+[在线演示](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [真实公开 PDF 评测](real_evaluation/README.md) · [RAG 集成示例](examples/rag_integration.py) · [AI 对话交接试点](examples/handoff_pilot/README.md)
 
 适合 AI 学习、研究笔记、RAG 开发、智能体文档审阅工作流。工具完全本地运行，
 无需 API Key，不上传 PDF，也不需要下载大模型。本项目只核查**字面证据**，
@@ -32,6 +32,8 @@ py -m doc_evidence audit examples/claims.json --source demo=examples/chinese-dem
 ## 验证你自己的 PDF
 
 1. 将生成答案的 AI 的输出整理为 JSON（使用 [提示词](AI_EVIDENCE_PROMPT.md)）。
+   v0.3.1 起也可直接复制一个完整 Markdown JSON 代码块，保存为 UTF-8 文本。
+   不接受代码块之外的说明或多个代码块，避免悄悄遗漏内容。
 2. 把原始 PDF 与 JSON 放在本地文件夹中，并给原始 PDF 指定一个 ID。
 3. 运行：
 

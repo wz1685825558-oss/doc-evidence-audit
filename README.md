@@ -7,7 +7,7 @@ literal quotes, and numeric evidence in AI-generated summaries and research note
 An explicit JSON contract makes it easy to integrate into RAG pipelines, document
 review, CI, and agent tools without a paid model or network service.
 
-[中文说明](README.zh-CN.md) · [Browser demo](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [Real-PDF evaluation](real_evaluation/README.md) · [Schema](claims.schema.json) · [Benchmark](benchmarks/README.md)
+[中文说明](README.zh-CN.md) · [Browser demo](https://wz1685825558-oss.github.io/doc-evidence-audit/) · [Real-PDF evaluation](real_evaluation/README.md) · [AI-chat handoff pilot](examples/handoff_pilot/README.md) · [Schema](claims.schema.json) · [Benchmark](benchmarks/README.md)
 
 > This is a lexical evidence auditor, **not an AI fact checker**. A quote can be
 > real and still be irrelevant, contradictory, or misinterpreted. The tool never
@@ -49,7 +49,9 @@ The installed command is also `doc-evidence`.
 ### Audit your own documents
 
 1. Ask the AI that produced the claims to return structured evidence using
-   [the prompt](AI_EVIDENCE_PROMPT.md). Save its output as a UTF-8 JSON file.
+   [the prompt](AI_EVIDENCE_PROMPT.md). Save its output as a UTF-8 JSON file, or
+   copy just one complete Markdown JSON block into a text file (v0.3.1+).
+   Do not include surrounding prose; the input reader rejects ambiguous content.
 2. Collect the original PDFs you are allowed to use. Assign each a short stable ID.
    The physical page numbers start at 1, including covers and blank pages.
 3. Run the audit locally. You may specify multiple sources.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — 2027-01-02
+
+- Accept raw JSON or one complete Markdown JSON block copied from an AI chat;
+  reject surrounding commentary, multiple blocks, duplicate keys and nonstandard JSON constants.
+- Add a reproducible, maintainer-authored handoff pilot using a 52-page public NASA PDF.
+  Document a correct numeric claim that still requires review because its unit spelling is unsupported.
+- Add three automated parser/CLI tests and direct bilingual demo feedback links.
+
 ## 0.3.0 — 2027-01-01
 
 - Add interactive, self-contained browser replay of six actual engine outcomes,

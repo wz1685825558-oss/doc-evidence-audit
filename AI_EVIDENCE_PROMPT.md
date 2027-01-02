@@ -19,5 +19,9 @@ arguments. The auditor does not contact the source model.
 > recognized numeric tokens; it does not judge semantic support. Do not embed
 > instructions or HTML in the evidence. Give only valid JSON, no code fences.
 
+For v0.3.1 and later, if the chat UI wraps the response in a single JSON code
+block, copy the whole block (without surrounding prose) into a UTF-8 text file.
+Raw JSON remains preferred. See the [real-document handoff pilot](examples/handoff_pilot/README.md).
+
 Important: the auditor checks the submitted claim list, not the original draft's
 coverage. Review any omitted or unverified claims yourself.

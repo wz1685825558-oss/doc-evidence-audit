@@ -52,6 +52,19 @@ class CLITests(unittest.TestCase):
             claims.write_text("{}",encoding="utf-8")
             self.assertEqual(cli("audit",claims,"--source",f"demo={ROOT/'examples/chinese-demo.pdf'}").returncode,1)
 
+    def test_single_fenced_chat_output_support_and_fail_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            raw=(ROOT/"examples/claims.json").read_text(encoding="utf-8")
+            claims=p/"chat-output.md"
+            claims.write_text("```json\n"+raw+"\n```\n",encoding="utf-8")
+            args=["audit",claims,"--source",f"demo={ROOT/'examples/chinese-demo.pdf'}"]
+            r=cli(*args)
+            self.assertEqual(r.returncode,2,r.stderr)
+            self.assertEqual(json.loads(r.stdout)["summary"]["claims"],4)
+            claims.write_text("Here are the claims:\n```json\n"+raw+"\n```",encoding="utf-8")
+            self.assertEqual(cli(*args).returncode,1)
+
     def test_html_escapes_untrusted_input(self):
         r={"summary":{"claims":1,"evidence_checks_pass":1,"review_required":0},
            "documents":[],"claims":[{"id":"x","statement":"<img src=x onerror=alert(1)>","status":"evidence_checks_pass",

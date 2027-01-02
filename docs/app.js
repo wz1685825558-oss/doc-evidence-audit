@@ -40,6 +40,13 @@ function renderResult(){
  const c=data.cases[selected],r=c.result,e=r.citations[0],pass=r.status==="evidence_checks_pass";
  $("result").hidden=!revealed;
  $("result").classList.toggle("review",!pass);
+ // Link only to a new issue draft with this public demo's case ID. Never
+ // append the visitor's source text or submit anything automatically.
+ const feedback=new URL("https://github.com/wz1685825558-oss/doc-evidence-audit/issues/new");
+ feedback.searchParams.set("template","evidence-issue.md");
+ feedback.searchParams.set("title","[Evidence] Demo case "+String(selected+1).padStart(2,"0")+" ("+c.id+")");
+ $("report-result").href=feedback.href;
+
  $("verdict").textContent=pass?t("✓ EVIDENCE CHECKS PASS","✓ 字面证据检查通过"):t("! REVIEW REQUIRED","! 需要复核");
  $("explanation").textContent=c.description[locale];
  const d=$("details");d.replaceChildren(detail(t("Quotation / page","引句 / 页码"),label(e.status)));

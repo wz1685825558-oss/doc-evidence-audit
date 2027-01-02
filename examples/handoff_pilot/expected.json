@@ -1,0 +1,7 @@
+{
+  "fold": "evidence_checks_pass",
+  "light": "evidence_checks_pass",
+  "wrong-page": "review_required",
+  "wrong-value": "review_required",
+  "manual-review": "review_required"
+}
